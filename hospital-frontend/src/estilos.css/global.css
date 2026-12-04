@@ -1,0 +1,41 @@
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #F3F0FA;
+    color: #263047;
+}
+
+/* Botones generales */
+button {
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* Enlaces */
+a {
+    text-decoration: none;
+}
+
+/* Colores principales */
+:root {
+    --oscuro: #172033;
+    --violeta: #7656D6;
+    --turquesa: #16B8A6;
+    --fondo: #F3F0FA;
+    --blanco: #FFFFFF;
+    --texto: #263047;
+    --gris: #8992A5;
+    --borde: #E5E1EF;
+}
